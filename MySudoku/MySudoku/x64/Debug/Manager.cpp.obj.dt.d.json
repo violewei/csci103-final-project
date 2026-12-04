@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\weivi\\onedrive\\desktop\\usc stuff\\2026-2027 second year\\study materials fall\\csci103-lab-final-project----sudoku-main\\mysudoku\\mysudoku\\manager.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\weivi\\onedrive\\desktop\\usc stuff\\2026-2027 second year\\study materials fall\\csci103-lab-final-project----sudoku-main\\mysudoku\\mysudoku\\manager.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
